@@ -203,6 +203,7 @@ header h1 {
 
 nav {
   margin-top: 10px;
+  display: inline;
 }
 
 nav a {
@@ -629,4 +630,21 @@ footer {
 #formMessage {
   text-align: center;
   font-size: 14px;
+}
+
+#logoutBtn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  background-color: red;
+  display: inline;
+}
+
+.play {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 24px;
+  color: #333;
 }
