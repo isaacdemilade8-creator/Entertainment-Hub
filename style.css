@@ -625,3 +625,8 @@ footer {
 .contact-form button:hover {
   background: #e03e00;
 }
+
+#formMessage {
+  text-align: center;
+  font-size: 14px;
+}
