@@ -1,3 +1,6 @@
+import { container1 } from '../Entertainment hub rating/script.js';
+
+
 document.addEventListener("DOMContentLoaded", () => {
   const contactForm = document.getElementById("contactForm");
   const formMessage = document.getElementById("formMessage");
@@ -31,4 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
       console.error(error);
     });
   });
+
+  container1
+
 });

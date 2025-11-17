@@ -3,22 +3,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="assets/images/favicon.jpeg" type="image/x-icon">
   <title>Login</title>
   <link rel="stylesheet" href="auth.css" />
+  <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
 </head>
 <body>
+<div class="der">
   <div class="container">
+    <div class="h22">
     <h2>Login</h2>
+    </div>
 
     <form id="loginForm">
       <input type="text" id="loginUsername" placeholder="Username" required />
       <input type="password" id="loginPassword" placeholder="Password" required />
       <button type="submit">Login</button>
 
-      <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+      <p class="wer">Don't have an account? <a href="signup.html">Sign Up</a></p>
     </form>
   </div>
 
+  <div class="container1">
+      <div class="header">
+        <h1 class="faqs">
+          <i class="bi bi-star-fill star"></i>
+          FAQs
+        </h1>
+      </div>
+      <div class="faq">
+        <div class="options">
+          <div class="opt1">
+            <div class="flex">
+              <div class="flextext">
+                <p class="free" onclick="show()">
+                  What is Frontend Mentor, and how will it help me?
+                </p>
+              </div>
+              <div class="flexicons">
+                <i class="bi bi-plus-circle-fill plus"></i>
+                <i class="bi bi-dash-circle-fill minus"></i>
+              </div>
+            </div>
+            <div class="Answer">
+              Frontend Mentor offers realistic coding challenges to help
+              developers improve their frontend coding skills with projects in
+              HTML, CSS, and JavaScript. It's suitable for all levels and ideal
+              for portfolio building.
+            </div>
+          </div>
+          <div class="opt2">
+            <div class="flex">
+              <div class="flextext">
+                <p class="free">Is Frontend Mentor free?</p>
+              </div>
+              <div class="flexicons">
+                <i class="bi bi-plus-circle-fill plus"></i>
+                <i class="bi bi-dash-circle-fill minus"></i>
+              </div>
+            </div>
+            <div class="Answer">
+              <p class="yes">
+                Yes, Frontend Mentor offers both free and premium coding
+                challenges, with the free option providing access to a range of
+                projects suitable for all skill levels.
+              </p>
+            </div>
+          </div>
+          <div class="opt3">
+            <div class="flex">
+              <div class="flextext">
+                <p class="free">
+                  Can I use Frontend Mentor projects in my portfolio?
+                </p>
+              </div>
+              <div class="flexicons">
+                <i class="bi bi-plus-circle-fill plus"></i>
+                <i class="bi bi-dash-circle-fill minus"></i>
+              </div>
+            </div>
+            <div class="Answer">
+              <p class="yes2">
+                Yes, you can use projects completed on Frontend Mentor in your
+                portfolio. It's an excellent way to showcase your skills to
+                potential employers!
+              </p>
+            </div>
+          </div>
+          <div class="opt4">
+            <div class="flex">
+              <div class="flextext">
+                <p class="free">
+                  How can I get help if I'm stuck on a challenge?
+                </p>
+              </div>
+              <div class="flexicons">
+                <i class="bi bi-plus-circle-fill plus"></i>
+                <i class="bi bi-dash-circle-fill minus"></i>
+              </div>
+            </div>
+            <div class="Answer">
+              <p class="yes3">
+                The best place to get help is inside Frontend Mentor's Discord
+                community. There's a help channel where you can ask questions
+                and seek support from other community members.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
   <script type="module" src="js/login.js"></script>
 </body>
 </html>

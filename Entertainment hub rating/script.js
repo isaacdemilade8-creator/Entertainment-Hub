@@ -4,6 +4,8 @@ let submit = document.querySelector(".submit1");
 let numbers = document.querySelectorAll(".numbers");
 let selectedRating = null;
 
+export { container1 };
+
 // Hide the thank you container initially
 container2.classList.add('display');
 
